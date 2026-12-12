@@ -1,16 +1,50 @@
-## Hi there 👋
+# Olá! Eu sou Arlley Lopes 👋
 
-<!--
-**ArlleyL/ArlleyL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Desenvolvedor Full Stack | Java & Spring Boot | React
 
-Here are some ideas to get you started:
+Sou desenvolvedor em formação, interessado em construir aplicações web completas, desenvolver soluções para problemas reais e aprimorar minhas habilidades em engenharia de software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente, concentro meus estudos no desenvolvimento backend com **Java e Spring Boot**, enquanto desenvolvo minhas habilidades frontend com **JavaScript e React**.
+
+---
+
+## 🚀 Tecnologias e ferramentas
+
+### Backend
+- Java
+- Spring Boot
+- Spring Data JPA
+- Spring Security
+- Hibernate
+- MapStruct
+- Maven
+
+### Frontend
+- JavaScript
+- React
+- HTML5
+- CSS3
+
+### Banco de dados
+- MySQL
+- SQL
+
+### Ferramentas e outros conhecimentos
+- Git e GitHub
+- Insomnia
+- Swagger / OpenAPI
+- REST APIs
+- DTOs e Entity Mapping
+- Programação Orientada a Objetos (POO)
+
+---
+
+## 🎯 Objetivo profissional
+
+Busco evoluir como desenvolvedor Full Stack, participando de projetos que me permitam aplicar meus conhecimentos, aprender novas tecnologias e contribuir para a construção de soluções eficientes e bem estruturadas.
+
+Tenho interesse em oportunidades de desenvolvimento de software, especialmente com Java, Spring Boot e React.
+
+---
+
+⭐ Obrigado por visitar meu perfil!
