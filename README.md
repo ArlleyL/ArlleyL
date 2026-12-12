@@ -2,7 +2,7 @@
 
 ### Desenvolvedor Full Stack | Java & Spring Boot | React
 
-Sou desenvolvedor em formação, interessado em construir aplicações web completas, desenvolver soluções para problemas reais e aprimorar minhas habilidades em engenharia de software.
+Sou desenvolvedor em formação, interessado em construir aplicações web completas mas com preferência em backend, desenvolver soluções para problemas reais e aprimorar minhas habilidades em engenharia de software.
 
 Atualmente, concentro meus estudos no desenvolvimento backend com **Java e Spring Boot**, enquanto desenvolvo minhas habilidades frontend com **JavaScript e React**.
 
